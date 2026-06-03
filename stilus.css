@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+article{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background
+}
+.kartyak{
+
+}
+#torinohatter{
+    background-image: url(forrasok/fooldal_forrasok/torino.png);
+}
+
+@media screen and (max-width: 600px){
+    .kartyak{
+        grid-template-columns: 1 fr;
+    }
+    
+}
