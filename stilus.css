@@ -3,23 +3,54 @@
 }
 body{
     font-family: Arial, Helvetica, sans-serif;
+    background-image: url(forrasok/fooldal_forrasok/torino.png);
+    background-size: cover;
+    
 }
 
 article{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
-    background
+    background-color: gray;
 }
 .kartyak{
+    margin: 20px;
+    text-align: center;
+    gap: 20px;
+}
 
-}
-#torinohatter{
-    background-image: url(forrasok/fooldal_forrasok/torino.png);
-}
 
 @media screen and (max-width: 600px){
     .kartyak{
         grid-template-columns: 1 fr;
     }
     
+}
+img{
+    max-width: 400px;
+}
+header{
+    margin: auto;
+    text-align: center;
+}
+a{
+    color: black;
+    border: 2px dotted;
+    padding: 10px;
+    background-color: antiquewhite;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 30px;
+}
+nav{
+    text-align: center;
+}
+ul{
+    text-align: center;
+    margin: auto;
+}
+footer{
+    color: antiquewhite;
+    text-align: center;
+    background-color: gray;
 }
